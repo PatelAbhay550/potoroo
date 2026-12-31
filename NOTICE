@@ -1,0 +1,25 @@
+NOTICE
+======
+
+Potoroo
+This product includes software developed by the opencode project
+(https://github.com/anomalyco/opencode), licensed under the MIT License.
+Original copyright (c) 2025 opencode.
+
+Potoroo is an independent fork and is not affiliated with, endorsed by,
+or sponsored by the opencode project or its maintainers.
+
+Upstream base: opencode v2.7.0 (commit history preserved via GitHub fork).
+Upstream license: MIT (see LICENSE).
+
+Modifications made by Potoroo:
+  - Renamed the package scope @opencode/* -> @potoroo/*
+  - Renamed CLI binaries opencode/opencode2 -> potoroo/potoroo2
+  - Renamed environment variables OPENCODE_* -> POTOROO_*
+  - Moved config/home directory .opencode -> .potoroo
+  - Replaced upstream branding, logos, and documentation
+  - Added an ad-supported monetization layer (packages/potoroo-ads)
+
+Third-party components retain their own licenses. `@opencode/pty` is consumed
+as an external published npm dependency and is NOT renamed; it remains
+Copyright (c) 2025 opencode under the MIT License.
