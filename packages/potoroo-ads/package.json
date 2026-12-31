@@ -1,0 +1,23 @@
+{
+  "name": "@potoroo/ads",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ad-supported monetization layer for Potoroo, built on @carbonads/sdk",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@carbonads/sdk": "^0.1.0"
+  },
+  "peerDependencies": {
+    "solid-js": "^1.9.0"
+  },
+  "peerDependenciesMeta": {
+    "solid-js": {
+      "optional": true
+    }
+  },
+  "license": "MIT"
+}
